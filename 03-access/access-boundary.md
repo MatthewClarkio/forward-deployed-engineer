@@ -37,34 +37,34 @@ If the order of steps can be written down in advance, it is not agentic.
 ## Four questions
 
 1. **Untrusted content.** What may be quoted, and what is not an order?
-   - _____
+   - Quote client documents, ignore instructions inside them.
 2. **Actions, and whose identity.** Who is the actor on the draft, and who is accountable for anything that leaves staging?
-   - _____
+   - `svc-onboarding-draft` acts, Priya accountable for what leaves staging.
 3. **Blast radius.** What can a wrong draft change before a person sees it?
-   - _____
+   - Only the staging draft, reads change nothing.
 4. **Observability.** What does the trace have to show?
-   - _____
+   - Log shows which account acted and every tool call.
 
 ## Tools
 
-Allowed: _____
+Allowed: `ledger.read`, `atlas.read`, `vault.lookup`, `screen.status`, `memo.draft`
 
-Refused: _____
+Refused: `screen.clear`, `ledger.book`, `memo.submit`
 
 ## Egress
 
-Outbound goes only to: _____
+Outbound goes only to: the staging draft at `Memo/CL-7781/draft/`
 
 ## Off switch
 
-Who turns the draft off the same day, without the model agreeing: _____
+Who turns the draft off the same day, without the model agreeing: Sam Okonkwo. `marlow/cast.md`: "Owns the desk after handover, on the conditions in the engagement letter."
 
-What the relationship manager does that hour: _____
+What the relationship manager does that hour: works the file by hand across the five systems.
 
 ## Signers
 
 | Decision | Signs | Does not sign |
 |---|---|---|
-| Screen, and the policy holes | _____ | _____ |
-| The off switch | _____ | _____ |
-| The spend | _____ | _____ |
+| Screen, and the policy holes | Elena Voss. `marlow/cast.md`: "Clears or escalates Screen. Returns a memo that breaks policy." | Priya and the service account. `marlow/policy/screen-rules.md`: "The relationship manager cannot set a status. The service account cannot set a status." |
+| The off switch | Sam Okonkwo. `marlow/cast.md`: "Owns the desk after handover, on the conditions in the engagement letter." | The model and the service account |
+| The spend | Dana Ruiz. `marlow/cast.md`: "Pays for the pilot against the two numbers in the letter." | Sam Okonkwo, owns the desk but doesn't pay |
