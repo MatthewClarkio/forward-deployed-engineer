@@ -56,7 +56,40 @@ There is obviously more missing due to only interviewing Priya. But all the indi
 
 | Step | Mark | Why |
 |---|---|---|
-| _____ | Delete, Human or Automate | _____ |
+| 1. Marcus sends the request | Human | Client's request, not ours |
+| 2. Priya skims the request and takes the amount and the deadline | Automate | Pull data: amount, deadline, the logistics money and the waiver claim |
+| 3a. Prepare the update for Dana | Automate | Reccomend based off of RAG |
+| 3b. Send the update to Dana | Human | Needs reviewed fro HITL check |
+| 4. Read the Atlas record and meeting note | Automate | Pull legal entity and former names |
+| 5. Re-reads the email | Delete | Duplicate of step 2 |
+| 6. Read the FAC-1844 covenant history | Automate | Pull covenant history and breach flag |
+| 7. Search Vault under "Harbor & Co" | Automate | Check Harbor & Co folder for waiver |
+| 8. Elena asks where the waiver is | Delete | Duplicate of step 7 |
+| 9. Search Vault under "Harbor Logistics" | Automate | Check Harbor Logistics folder for waiver |
+| 10. Move the waiver to the right folder | Human | Could copy with a trace, but still worth a HITL check |
+| 11. Read Screen case NS-4491 | Automate | Pull Screen status and match |
+| 12. Lina's phone call | Human | Unverified client claim |
+| 13. Note Lina's 30% (today in personal notes) | Human | Record Lina's ownership in Atlas |
+| 14. Priya asks Elena to note the match and move on | Delete | Duplicate of step 28 |
+| 15. Elena replies that only she clears reviews | Delete | Nothing changes |
+| 16. Priya deletes the "Noted" line | Delete | Duplicate of step 13 |
+| 17. Connect the $600k for Ortega Freight to Lina's 30% | Automate | Check against the credit policy extract |
+| 18. Read the parent financials, note 7 | Automate | Pull subsidiary revenue from footnotes |
+| 19. Search Vault for Harbor Components | Automate | Check Vault for subsidiary financials |
+| 20a. Draft the request to Marcus for the missing financials | Automate | Draft request to Marcus for missing financials |
+| 20b. Send the request to Marcus | Human | HITL check before sending to client |
+| 21. Marcus doesn't reply | Automate | Flag no reply and draft follow-up |
+| 22. Create the staging draft (today copied from last year's file) | Automate | Build draft from verified system data: sections 1 to 5 from system data, 6 blank for Priya |
+| 23. Recheck Screen | Delete | Duplicate of step 11 |
+| 24. Recheck Vault for Harbor Components | Delete | Duplicate of step 19 |
+| 25. Check the committee slot | Automate | Check committee slot status |
+| 26. Priya returns to the draft | Human | Priya reviews draft and writes recommendation |
+| 27. Elena reviews the draft | Human | Elena owns compliance review |
+| 28. Elena clears or escalates Screen | Human | Only Elena clears Screen in Northline |
+| 29. Priya signs the memo | Human | Priya signs anything that goes to committee |
+| 30. Committee decides | Human | Committee owns the credit decision |
+| 31. Ruth writes the minute | Human | Only Ruth writes the minute |
+| 32. Sam's team books the new limit | Human | Sam's team books only after the minute |
 
 ## Scores
 
