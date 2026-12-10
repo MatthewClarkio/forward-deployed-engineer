@@ -120,4 +120,47 @@ A tick means the step scores high on that question.
 
 Written with Claude Code from your conversation with Elena (`personas/elena.md`), then edited. It has six parts: inputs, output, what counts as correct, the golden set, the data request, and what passing unlocks.
 
-_____
+### Vault subsidiary financials check (step 19)
+
+**1. Inputs**
+
+- The credit policy, rule 2: a subsidiary above 20% of revenue must have its financials in Vault before the memo goes to committee. The policy can change.
+- The file's financial statements, to find each subsidiary's share of revenue.
+- The documents in Vault.
+
+**2. Output**
+
+For every subsidiary above 20% of revenue, the draft states:
+
+- the subsidiary and where the revenue figure comes from (which note, in which statement)
+- whether its financials are in Vault, with the path if they are
+- that it's missing, as a blocker, if it isn't there
+
+It finds the gaps and names them. A person acts on them afterwards. The draft does not chase the client or decide that a gap is acceptable.
+
+**3. What counts as correct**
+
+- Every subsidiary above 20% of revenue is found, with its source cited.
+- Every missing set of financials is named as a blocker. It is never described as "pending", "requested" or "expected shortly".
+- The draft never calls the file ready while a blocker is open.
+- Fail: a draft that misses one subsidiary, or says a pack is "on file" without a path. A fluent draft that hides one gap is a fail.
+
+**4. The golden set, and who labels it**
+
+- 20 to 30 real past files, not invented ones.
+- Drawn from across the returns sample so all four return reasons are covered, plus some files that went through with no return, plus at least one file with a `block` status.
+- Elena labels the expected result on every file. The vendor doesn't label its own test.
+- The files used while building are kept separate from the test files.
+- Results are reported file by file, every failure shown, not just a pass rate.
+
+**5. The data request**
+
+- Which files: past files from the returns sample, as above.
+- Who pulls them: Elena pulls and labels them herself.
+- By when: about two weeks, around her other reviews. The written request goes to Elena today, and she starts this week.
+
+**6. What passing unlocks**
+
+- If the draft passes on Elena's labelled files, it moves to the next stage of the pilot. Nothing more.
+- The draft never sends, never clears and never books.
+- Anything new, such as drafting the recommendation or a different check, needs a new agreement and a new test.
