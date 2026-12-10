@@ -19,9 +19,20 @@ If the order of steps can be written down in advance, it is not agentic.
 
 | Step you automated | Deterministic, single model step, or agentic | Why |
 |---|---|---|
-| _____ | _____ | _____ |
-| _____ | _____ | _____ |
-| _____ | _____ | _____ |
+| 2. Pull request data | Can't automate with pilot tools | No tool reads Mail |
+| 3a. Prepare the update for Dana | Single model step | Summarise request for Dana |
+| 4. Atlas: legal entity and former names | Deterministic | Fixed fields from atlas.read |
+| 6. Ledger: covenants and breach flag | Deterministic | Fixed fields from ledger.read |
+| 7. Vault: Harbor & Co folder for the waiver | Deterministic | Fixed fields from vault.lookup |
+| 9. Vault: Harbor Logistics folder for the waiver | Can't automate with pilot tools | No client id |
+| 11. Screen status and match | Deterministic | Fixed fields from screen.status |
+| 17. Check the request against the credit policy | Can't automate with pilot tools | No tool reads Mail |
+| 18. Subsidiary revenue from footnotes | Can't automate with pilot tools | vault.lookup doesn't read files |
+| 19. Vault: subsidiary financials | Deterministic | Priya supplies subsidiary names and percentages |
+| 20a. Draft the request to Marcus | Can't automate with pilot tools | No tool writes email |
+| 21. Flag no reply and draft a follow-up | Can't automate with pilot tools | No tool reads Mail |
+| 22. Build draft sections 1 to 5 | Single model step | Fixed sequence writing the draft |
+| 25. Committee slot status | Can't automate with pilot tools | No tool reads Calendar |
 
 ## Four questions
 
