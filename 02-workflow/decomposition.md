@@ -97,7 +97,20 @@ A tick means the step scores high on that question.
 
 | Step | How often | What it costs today | How easily it’s fixed | Can you read the data | Who would use it | Highs |
 |---|---|---|---|---|---|---|
-| _____ | | | | | | _____ |
+| 2. Pull request data | ✓ | ✓ | ✓ | | ✓ | 4 |
+| 3a. Prepare the update for Dana | ✓ | | ✓ | | ✓ | 3 |
+| 4. Atlas: legal entity and former names | ✓ | ✓ | ✓ | | ✓ | 4 |
+| 6. Ledger: covenants and breach flag | ✓ | ✓ | ✓ | ✓ | ✓ | 5 |
+| 7. Vault: Harbor & Co folder for the waiver | ✓ | ✓ | ✓ | ✓ | ✓ | 5 |
+| 9. Vault: Harbor Logistics folder for the waiver | | ✓ | ✓ | | ✓ | 3 |
+| 11. Screen status and match | ✓ | ✓ | ✓ | ✓ | ✓ | 5 |
+| 17. Check the request against the credit policy | ✓ | ✓ | ✓ | | ✓ | 4 |
+| 18. Subsidiary revenue from footnotes | ✓ | ✓ | ✓ | | ✓ | 4 |
+| 19. Vault: subsidiary financials | ✓ | ✓ | ✓ | ✓ | ✓ | 5 |
+| 20a. Draft the request to Marcus | ✓ | ✓ | ✓ | | ✓ | 4 |
+| 21. Flag no reply and draft a follow-up | ✓ | ✓ | ✓ | | ✓ | 4 |
+| 22. Build draft sections 1 to 5 | ✓ | ✓ | ✓ | ✓ | ✓ | 5 |
+| 25. Committee slot status | ✓ | | ✓ | | ✓ | 3 |
 
 ## The step to build first
 
